@@ -1,0 +1,17 @@
+# Local tool databases (not part of the project)
+ruvector.db
+
+# Build output
+*.bin
+*.elf
+build/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors / OS
+.vscode/
+.claude/
+Thumbs.db
+.DS_Store
